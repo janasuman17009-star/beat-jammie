@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./server/gemini.ts","./server/index.ts","./shared/types.test.ts","./shared/types.ts"],"version":"5.7.3"}

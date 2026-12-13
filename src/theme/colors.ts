@@ -1,0 +1,16 @@
+export const THEME_COLORS = {
+  redPrimary: '#C8102E',
+  redDark: '#9E0B23',
+  redLight: '#FDE8EC',
+  redSoft: '#FFF5F6',
+  redBorder: 'rgba(200, 16, 46, 0.24)',
+  redBorderStrong: 'rgba(200, 16, 46, 0.55)',
+  bgPage: '#FFFFFF',
+  bgSurface: '#FFF8F9',
+  bgCard: '#FFFFFF',
+  textPrimary: '#1A1A1A',
+  textSecondary: '#4A4A4A',
+  textMuted: '#6E6E6E',
+  textOnRed: '#FFFFFF',
+  borderSubtle: 'rgba(26, 26, 26, 0.12)',
+} as const;
